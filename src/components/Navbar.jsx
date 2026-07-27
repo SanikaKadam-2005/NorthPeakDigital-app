@@ -19,6 +19,7 @@ export default function Navbar() {
             <a 
               key={i}
               href={`#${link.toLowerCase()}`} 
+              aria-label={`Navigate to ${link} section`}
               className="hover:text-sky-400 hover:bg-slate-800/60 px-4 py-1.5 rounded-full text-sm transition"
             >
               {link}
@@ -26,7 +27,11 @@ export default function Navbar() {
           ))}
         </div>
 
-        <a href="#contact" className="bg-sky-500 text-slate-950 px-5 py-2.5 rounded-full text-sm font-bold hover:bg-sky-400 transition transform hover:scale-105">
+        <a 
+          href="#contact" 
+          aria-label="Start Your Project - Go to contact form"
+          className="bg-sky-500 text-slate-950 px-5 py-2.5 rounded-full text-sm font-bold hover:bg-sky-400 transition transform hover:scale-105"
+        >
           Start Project
         </a>
       </div>

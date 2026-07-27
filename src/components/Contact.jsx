@@ -48,8 +48,9 @@ export default function Contact() {
 
           <form onSubmit={handleSubmit} className="space-y-7 bg-slate-900 border border-slate-800 p-12 rounded-3xl shadow-2xl">
             <div>
-              <label className="block text-sm font-bold text-slate-300 mb-2">Name</label>
+              <label htmlFor="user-name" className="block text-sm font-bold text-slate-300 mb-2">Name</label>
               <input
+                id="user-name"
                 type="text"
                 className={inputClass}
                 placeholder="Enter your name"
@@ -60,9 +61,10 @@ export default function Contact() {
             </div>
 
             <div>
-              <label className="block text-sm font-bold text-slate-300 mb-2">Email</label>
+              <label htmlFor="user-email" className="block text-sm font-bold text-slate-300 mb-2">Email</label>
               <input
-                type="text"
+                id="user-email"
+                type="email"
                 className={inputClass}
                 placeholder="Enter your business email"
                 value={formData.email}
@@ -72,8 +74,9 @@ export default function Contact() {
             </div>
 
             <div>
-              <label className="block text-sm font-bold text-slate-300 mb-2">Message</label>
+              <label htmlFor="user-message" className="block text-sm font-bold text-slate-300 mb-2">Message</label>
               <textarea
+                id="user-message"
                 rows="5"
                 className={inputClass}
                 placeholder="Describe your project goals"
